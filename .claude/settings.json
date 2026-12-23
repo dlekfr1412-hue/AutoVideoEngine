@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(//Volumes/**)",
+      "Bash(rm *Volumes*)",
+      "Bash(mv *Volumes*)",
+      "Bash(cp *Volumes*)",
+      "Bash(touch *Volumes*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Write|Edit|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/protect_volumes.py\"",
+            "timeout": 10,
+            "onFailure": "block",
+            "statusMessage": "원본 보호 검사"
+          }
+        ]
+      }
+    ]
+  }
+}

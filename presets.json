@@ -1,0 +1,233 @@
+{
+  "vlog": {
+    "description": "일상/여행 스토리 브이로그",
+    "target_duration": [
+      480,
+      1800
+    ],
+    "cut_len": [
+      2.0,
+      15.0
+    ],
+    "chronological": true,
+    "transcribe": true,
+    "clip_volume_db": 0,
+    "bgm_volume_db": -10,
+    "duck_db": -12,
+    "slowmo": null,
+    "beat_sync": false,
+    "transition": null,
+    "fade": {
+      "in": 0.5,
+      "out": 2.0
+    },
+    "edit_guide": "촬영 시간순. 중심은 대화와 현장 상황. 현장 블록(대부분): 음악 없이 현장음과 대화만, 대화는 길이 제한 없이 맥락이 이어지게, 대사 없는 순간(아이가 노는 장면, 파도 등)도 현장음 그대로. 음악 블록(컷에 \"music\": true)은 ① 장소 전환 ② 날짜 전환 ③ 같은 장소에서 시간을 빠르게 넘기는 둘러보기(그런 장면이 있을 때만) ④ 오프닝 미리보기·엔딩에만. 장소 전환: [이전 장소 마지막 장면 + 반응 여운] → 음악 → [새 장소 B-roll 1~2컷] → 음악이 빠지고 → [도착 장면, 현장음]. 전환 한 번은 10~20초, 음악은 첫 대사 전에 다 빠짐(빌드가 맞춤). B-roll은 전환에만, 없는 B-roll을 억지로 넣지 않음 (우선순위: 미러리스로 일부러 찍은 컷 → 액션5 도착 순간의 안정 구간 → 차창 밖 → 없으면 음악 없이 그냥 컷). 운전은 전환 블록 안 차창 1~2컷, 차 안 대화가 재밌으면 현장 블록으로. 같은 장소 안 장면 변화는 음악 없이 그냥 컷. 대화 뒤 숨 쉴 틈은 반응·미소 여운 0.4~0.6초. 곡은 날짜마다 한 곡(맨 위 \"bgm\" 리스트 = 날짜 순서), 전환마다 그 곡의 다른 소절. 8초 넘는 B-roll은 reason에 '길게: 이유'. 컷 in/out은 context의 안정 구간(sweet_spot) 안에서. 효과음 없음. A-roll은 현장음 100%(volume_db null), B-roll은 volume_db -96. 장소가 바뀌는 첫 컷에 \"chapter\": \"장소명\". 오프닝 미리보기(\"preview\": true, 1일차 곡)와 엔딩(마지막 날 곡)은 음악.",
+    "fit_to_bgm": false,
+    "subtitles": true,
+    "sfx_volume_db": null,
+    "beat_snap": "music_only",
+    "music": "blocks",
+    "motion": "minimal",
+    "establishing": false,
+    "preview": true,
+    "day_fade": true,
+    "jump_fix": true,
+    "jl_cut": [
+      0.8,
+      1.0
+    ],
+    "look": {
+      "name": "warm_film",
+      "strength": 0.3
+    }
+  },
+  "short": {
+    "description": "빠른 하이라이트 (릴스/쇼츠)",
+    "target_duration": [
+      60,
+      180
+    ],
+    "cut_len": [
+      1.2,
+      3.0
+    ],
+    "chronological": false,
+    "transcribe": true,
+    "clip_volume_db": -96,
+    "bgm_volume_db": 0,
+    "duck_db": null,
+    "slowmo": null,
+    "beat_sync": true,
+    "transition": null,
+    "fade": null,
+    "edit_guide": "이동 구간 완전 배제. 랜드마크/음식 클로즈업/역동적 장면만 빠르게. 현장음은 기본 음소거, 웃음·짧은 감탄사 컷만 EDL에서 volume_db를 올려 유지. 9:16 세로 타임라인(16:9 원본은 중앙 크롭, 화면 폭의 약 1/3만 남음) → 피사체가 화면 중앙에 있는 컷 우선.",
+    "fit_to_bgm": false,
+    "canvas": [
+      1080,
+      1920
+    ]
+  },
+  "wedding": {
+    "description": "본식 웨딩 시네마틱 하이라이트",
+    "target_duration": [
+      180,
+      300
+    ],
+    "cut_len": [
+      2.0,
+      4.5
+    ],
+    "chronological": true,
+    "transcribe": true,
+    "clip_volume_db": -96,
+    "bgm_volume_db": -3,
+    "duck_db": null,
+    "slowmo": {
+      "rate": 0.4
+    },
+    "beat_sync": false,
+    "transition": {
+      "type": "cross_dissolve",
+      "duration": 0.5
+    },
+    "fade": {
+      "in": 1.0,
+      "out": 2.0
+    },
+    "edit_guide": "흔들림 적고 구도 안정적인 컷, 신랑/신부/가족의 행복한 표정, 감동 순간, 디테일 샷 우선. 박수/환호/주례/서약 컷만 volume_db를 올려 믹싱. 슬로우는 can_slow(50fps 이상) 클립만: 59.94p→0.4, 119.88p→0.4/0.2(빌드가 정수 프레임 배수로 스냅). 24/25/30p는 정배속만. 시네마틱 연출(레터박스·정적 컷 켄 번즈·챕터 플래시)은 자동. 식순이 바뀌는 첫 컷에 \"chapter\", 하이라이트 컷에 \"title\", 세로/스틸 느낌 컷 2~3장은 \"split\"로 폴라로이드 분할 화면 1~2회.",
+    "fit_to_bgm": false,
+    "titles": {
+      "open": "2026.00.00\nGROOM & BRIDE",
+      "close": "Thank you",
+      "duration": 5
+    },
+    "sfx_volume_db": -15,
+    "motion": "cinematic",
+    "establishing": true,
+    "jump_fix": true,
+    "letterbox": 2.35,
+    "ken_burns": 1.08,
+    "chapter_flash": true,
+    "look": {
+      "name": "warm_film",
+      "strength": 0.7
+    }
+  },
+  "pre_wedding": {
+    "description": "웨딩 식전영상 (BGM 1곡 길이)",
+    "target_duration": [
+      150,
+      210
+    ],
+    "cut_len": [
+      1.5,
+      3.0
+    ],
+    "chronological": false,
+    "transcribe": false,
+    "clip_volume_db": -96,
+    "bgm_volume_db": 0,
+    "duck_db": null,
+    "slowmo": {
+      "rate": 0.4
+    },
+    "beat_sync": true,
+    "transition": null,
+    "fade": {
+      "in": 1.5,
+      "out": 3.0
+    },
+    "edit_guide": "연회장 스크린용. 대화 무시, 비주얼만: 밝게 웃는 커플 투샷, 여행지 풍경, 데이트 스냅 무드. 현장음 완전 음소거, BGM 100%. 컷은 비트에 스냅. 슬로우는 can_slow 클립만(빌드가 강제), 정배속 컷은 원본 2.5초 이상. 장소가 바뀌는 첫 컷에 \"chapter\"(플래시+타이포), 하이라이트에 \"title\", 세로 컷 2~3장은 \"split\"로 폴라로이드 분할 화면 1~2회. 레터박스·켄 번즈는 자동.",
+    "fit_to_bgm": true,
+    "titles": {
+      "open": "2026.00.00\nGROOM & BRIDE",
+      "close": "Thank you",
+      "duration": 5
+    },
+    "sfx_volume_db": -15,
+    "motion": "cinematic",
+    "establishing": true,
+    "jump_fix": true,
+    "letterbox": 2.35,
+    "ken_burns": 1.08,
+    "chapter_flash": true,
+    "look": {
+      "name": "warm_film",
+      "strength": 0.7
+    }
+  },
+  "highlight": {
+    "description": "하이라이트 1~3분 (가로 16:9): 리듬에 맞춘 빠른 하이라이트, 곡 하나 길이. EDL 최상위 \"style\": upbeat(기본) | cinematic",
+    "target_duration": [
+      60,
+      180
+    ],
+    "cut_len": [
+      1.5,
+      3.0
+    ],
+    "chronological": false,
+    "transcribe": true,
+    "clip_volume_db": -96,
+    "bgm_volume_db": 0,
+    "duck_db": null,
+    "slowmo": null,
+    "beat_sync": true,
+    "transition": null,
+    "fade": {
+      "in": 1.0,
+      "out": 2.0
+    },
+    "fit_to_bgm": true,
+    "sfx_volume_db": -15,
+    "motion": "minimal",
+    "establishing": false,
+    "jump_fix": true,
+    "default_style": "upbeat",
+    "styles": {
+      "cinematic": {
+        "cut_len": [
+          1.5,
+          3.0
+        ],
+        "slowmo": {
+          "rate": 0.4
+        },
+        "motion": "cinematic",
+        "letterbox": 2.35,
+        "ken_burns": 1.08,
+        "chapter_flash": true,
+        "duck_db": -8,
+        "peak_volume_db": -8,
+        "titles": {
+          "open": "",
+          "close": "",
+          "duration": 4
+        },
+        "look": {
+          "name": "teal_orange",
+          "strength": 0.7
+        }
+      },
+      "upbeat": {
+        "cut_len": [
+          0.8,
+          2.0
+        ],
+        "slowmo": null,
+        "motion": "minimal",
+        "fade": {
+          "in": 0.3,
+          "out": 1.5
+        },
+        "duck_db": -8,
+        "peak_volume_db": -6,
+        "look": {
+          "name": "warm_film",
+          "strength": 0.35
+        }
+      }
+    },
+    "edit_guide": "음악이 처음부터 끝까지 주인공. 가장 좋은 순간만, 시간순이 아니어도 됨. 첫 5초에 가장 강한 컷. 컷은 박자에 맞춰 짧게(마디 첫 박, 3~4컷마다 반 박 컷). 대화는 넣지 않음 — 현장음은 기본 음소거, 웃음·환호 같은 오디오 피크 컷만 \"peak\": true로 살짝 살림. 곡 하나 길이에 맞춤(fit_to_bgm 기본, 3분보다 긴 곡은 후렴 뒤 소리가 잦아드는 마디에서 페이드로 끝냄). upbeat(기본): 빠른 컷·비트 싱크·minimal / cinematic(사용자가 지정할 때만): 레터박스·켄 번즈·슬로우(can_slow만)·타이포·플래시."
+  }
+}

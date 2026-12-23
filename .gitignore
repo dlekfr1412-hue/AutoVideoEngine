@@ -1,0 +1,41 @@
+# Virtual environments
+.venv/
+.venv-vocal/
+__pycache__/
+*.py[cod]
+
+# Heavy media & outputs
+media/
+output/
+# 음악(저작권 곡 포함)은 깃허브에 올리지 않음 — 맥에만 보관
+*.mp3
+*.m4a
+*.flac
+*.aac
+*.ogg
+# 앨범 북클릿·커버 이미지도 올리지 않음 (bgm/에는 library.json·usage.json·분류수정.txt만)
+*.mov
+*.mp4
+*.m4v
+*.wav
+*.npz
+
+# Heavy workspace caches & generated thumbnails (keep fcp/ and edl/ and *.md)
+workspace/*/proxies/
+workspace/*/cache/
+workspace/*/thumbs/
+workspace/*/contact_sheets/
+workspace/*/audio_peaks/
+workspace/*/analysis/
+workspace/*/transcripts/
+
+# OS
+.DS_Store
+
+bgm/**/*.jpg
+bgm/**/*.png
+*.torrent
+AutoVideoEngine.app/
+workspace/*/.storyboard_snapshot.json
+workspace/project_groups.json
+workspace/.launch_claude.command

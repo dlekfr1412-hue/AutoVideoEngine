@@ -1,0 +1,9 @@
+# 분류 수정 — 자동 판정보다 항상 우선. 여기 적은 곡은 다시 자동 분류하지 않습니다.
+# 형식: 곡 이름 = 분위기, 보컬 있음/없음      (보컬은 생략 가능)
+# 분위기: upbeat / chill / emotional / funny / epic (epic은 자동 선곡에 안 쓰임)
+# 곡 이름은 파일 이름(확장자 빼고)이나 그 일부. 여러 곡에 맞으면 적용하지 않고 알려 줌.
+# 예)
+# 08. 前前前世 [movie ver.] = upbeat, 보컬 있음
+# Howl's Moving Castle Theme = emotional, 보컬 없음
+08. DOA = epic
+2기 OP (TV Ver.) = epic
